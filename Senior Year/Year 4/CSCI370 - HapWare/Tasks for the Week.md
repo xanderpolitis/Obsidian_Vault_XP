@@ -1,0 +1,5 @@
+- [ ] Feedback page
+	- [ ] text is black on black
+	- [ ] make sure the feedback is sent back to us
+- [ ] quick login
+- [ ] swipe down should go back to home in experiments

@@ -1,0 +1,50 @@
+{
+  "command_timeout": 5,
+  "templates_folder": "",
+  "templates_pairs": [
+    [
+      "",
+      ""
+    ]
+  ],
+  "trigger_on_file_creation": true,
+  "auto_jump_to_cursor": false,
+  "enable_system_commands": false,
+  "shell_path": "",
+  "user_scripts_folder": "",
+  "enable_folder_templates": true,
+  "folder_templates": [
+    {
+      "folder": "Year 4/CSCI475 - Info Sec",
+      "template": "System Folders/Templates/Info Sec Template.md"
+    },
+    {
+      "folder": "Year 4/CSCI442 - OS",
+      "template": "System Folders/Templates/OS Template.md"
+    },
+    {
+      "folder": "Year 4/CSCI471 - Networks",
+      "template": "System Folders/Templates/Networks Template.md"
+    },
+    {
+      "folder": "Year 4/CSCI370 - HapWare",
+      "template": "System Folders/Templates/Field Session Template.md"
+    }
+  ],
+  "enable_file_templates": false,
+  "file_templates": [
+    {
+      "regex": ".*",
+      "template": ""
+    }
+  ],
+  "syntax_highlighting": true,
+  "syntax_highlighting_mobile": false,
+  "enabled_templates_hotkeys": [
+    ""
+  ],
+  "startup_templates": [
+    ""
+  ],
+  "intellisense_render": 1
+}
